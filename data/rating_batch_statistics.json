@@ -1,0 +1,421 @@
+{
+    "time_zone": "UTC",
+    "batches": {
+        "total_ratings": 1000209,
+        "total_batches": 471163,
+        "single_rating_batches": 226181,
+        "multi_rating_batches": 244982,
+        "ratings_in_multi_rating_batches": 774028,
+        "multi_rating_share_pct": 77.3866,
+        "batches_of_exactly_10": 661,
+        "batches_larger_than_10": 468,
+        "batches_larger_than_10_pct": 0.0993,
+        "ratings_in_batches_larger_than_10": 6567,
+        "users_with_batches_larger_than_10": 124,
+        "batch_size_statistics": {
+            "count": 471163,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 2.0,
+            "mean": 2.1229,
+            "p75": 3.0,
+            "p90": 4.0,
+            "p95": 5.0,
+            "p99": 8.0,
+            "max": 30.0
+        },
+        "size_distribution": {
+            "1": {
+                "batches": 226181,
+                "ratings": 226181,
+                "batches_pct": 48.0048,
+                "ratings_pct": 22.6134
+            },
+            "2": {
+                "batches": 110199,
+                "ratings": 220398,
+                "batches_pct": 23.3887,
+                "ratings_pct": 22.0352
+            },
+            "3": {
+                "batches": 62860,
+                "ratings": 188580,
+                "batches_pct": 13.3415,
+                "ratings_pct": 18.8541
+            },
+            "4": {
+                "batches": 34081,
+                "ratings": 136324,
+                "batches_pct": 7.2334,
+                "ratings_pct": 13.6296
+            },
+            "5": {
+                "batches": 18354,
+                "ratings": 91770,
+                "batches_pct": 3.8955,
+                "ratings_pct": 9.1751
+            },
+            "6": {
+                "batches": 9656,
+                "ratings": 57936,
+                "batches_pct": 2.0494,
+                "ratings_pct": 5.7924
+            },
+            "7": {
+                "batches": 5013,
+                "ratings": 35091,
+                "batches_pct": 1.064,
+                "ratings_pct": 3.5084
+            },
+            "8": {
+                "batches": 2458,
+                "ratings": 19664,
+                "batches_pct": 0.5217,
+                "ratings_pct": 1.966
+            },
+            "9": {
+                "batches": 1232,
+                "ratings": 11088,
+                "batches_pct": 0.2615,
+                "ratings_pct": 1.1086
+            },
+            "10": {
+                "batches": 661,
+                "ratings": 6610,
+                "batches_pct": 0.1403,
+                "ratings_pct": 0.6609
+            },
+            "11": {
+                "batches": 106,
+                "ratings": 1166,
+                "batches_pct": 0.0225,
+                "ratings_pct": 0.1166
+            },
+            "12": {
+                "batches": 83,
+                "ratings": 996,
+                "batches_pct": 0.0176,
+                "ratings_pct": 0.0996
+            },
+            "13": {
+                "batches": 85,
+                "ratings": 1105,
+                "batches_pct": 0.018,
+                "ratings_pct": 0.1105
+            },
+            "14": {
+                "batches": 48,
+                "ratings": 672,
+                "batches_pct": 0.0102,
+                "ratings_pct": 0.0672
+            },
+            "15": {
+                "batches": 38,
+                "ratings": 570,
+                "batches_pct": 0.0081,
+                "ratings_pct": 0.057
+            },
+            "16": {
+                "batches": 29,
+                "ratings": 464,
+                "batches_pct": 0.0062,
+                "ratings_pct": 0.0464
+            },
+            "17": {
+                "batches": 16,
+                "ratings": 272,
+                "batches_pct": 0.0034,
+                "ratings_pct": 0.0272
+            },
+            "18": {
+                "batches": 13,
+                "ratings": 234,
+                "batches_pct": 0.0028,
+                "ratings_pct": 0.0234
+            },
+            "19": {
+                "batches": 9,
+                "ratings": 171,
+                "batches_pct": 0.0019,
+                "ratings_pct": 0.0171
+            },
+            "20": {
+                "batches": 14,
+                "ratings": 280,
+                "batches_pct": 0.003,
+                "ratings_pct": 0.028
+            },
+            "21": {
+                "batches": 6,
+                "ratings": 126,
+                "batches_pct": 0.0013,
+                "ratings_pct": 0.0126
+            },
+            "22": {
+                "batches": 7,
+                "ratings": 154,
+                "batches_pct": 0.0015,
+                "ratings_pct": 0.0154
+            },
+            "23": {
+                "batches": 5,
+                "ratings": 115,
+                "batches_pct": 0.0011,
+                "ratings_pct": 0.0115
+            },
+            "25": {
+                "batches": 2,
+                "ratings": 50,
+                "batches_pct": 0.0004,
+                "ratings_pct": 0.005
+            },
+            "26": {
+                "batches": 2,
+                "ratings": 52,
+                "batches_pct": 0.0004,
+                "ratings_pct": 0.0052
+            },
+            "27": {
+                "batches": 2,
+                "ratings": 54,
+                "batches_pct": 0.0004,
+                "ratings_pct": 0.0054
+            },
+            "28": {
+                "batches": 2,
+                "ratings": 56,
+                "batches_pct": 0.0004,
+                "ratings_pct": 0.0056
+            },
+            "30": {
+                "batches": 1,
+                "ratings": 30,
+                "batches_pct": 0.0002,
+                "ratings_pct": 0.003
+            }
+        }
+    },
+    "intervals": {
+        "gap_seconds": {
+            "count": 465123,
+            "min": 1.0,
+            "p25": 21.0,
+            "median": 32.0,
+            "mean": 106584.6564,
+            "p75": 59.0,
+            "p90": 146.0,
+            "p95": 514.0,
+            "p99": 2089664.58,
+            "max": 88923270.0
+        },
+        "gap_ranges": {
+            "1-5 seconds": {
+                "count": 8637,
+                "pct": 1.8569
+            },
+            "6-10 seconds": {
+                "count": 4360,
+                "pct": 0.9374
+            },
+            "11-30 seconds": {
+                "count": 207316,
+                "pct": 44.5723
+            },
+            "31-60 seconds": {
+                "count": 132624,
+                "pct": 28.5137
+            },
+            "61-300 seconds": {
+                "count": 83595,
+                "pct": 17.9727
+            },
+            "301-1800 seconds": {
+                "count": 9468,
+                "pct": 2.0356
+            },
+            "1801-3600 seconds": {
+                "count": 750,
+                "pct": 0.1612
+            },
+            "3601-86400 seconds": {
+                "count": 3697,
+                "pct": 0.7948
+            },
+            "Over 1 day": {
+                "count": 14676,
+                "pct": 3.1553
+            }
+        }
+    },
+    "timestamp_alignment": {
+        "distinct_timestamps": 458455,
+        "timestamps_with_multiple_users": 11991,
+        "timestamps_with_multiple_users_pct": 2.6155,
+        "user_batches_at_shared_timestamps": 24699,
+        "ratings_at_shared_timestamps": 57448,
+        "max_users_at_same_timestamp": 5,
+        "batches_at_minute_boundary": 7660,
+        "batches_at_5_minute_boundary": 1575,
+        "batches_at_hour_boundary": 121,
+        "boundary_rates_pct": {
+            "minute": 1.6258,
+            "5_minutes": 0.3343,
+            "hour": 0.0257
+        },
+        "second_of_minute_distribution": {
+            "0": 7660,
+            "1": 7829,
+            "2": 7853,
+            "3": 7793,
+            "4": 7685,
+            "5": 8041,
+            "6": 7869,
+            "7": 7865,
+            "8": 7873,
+            "9": 7987,
+            "10": 7653,
+            "11": 7960,
+            "12": 7946,
+            "13": 7872,
+            "14": 7895,
+            "15": 7608,
+            "16": 7773,
+            "17": 7887,
+            "18": 7779,
+            "19": 7803,
+            "20": 7878,
+            "21": 7814,
+            "22": 7801,
+            "23": 7926,
+            "24": 7968,
+            "25": 7819,
+            "26": 7876,
+            "27": 7780,
+            "28": 7939,
+            "29": 7888,
+            "30": 8010,
+            "31": 7974,
+            "32": 7752,
+            "33": 8030,
+            "34": 7790,
+            "35": 7819,
+            "36": 7664,
+            "37": 7710,
+            "38": 7801,
+            "39": 7969,
+            "40": 7952,
+            "41": 7953,
+            "42": 7900,
+            "43": 7779,
+            "44": 7989,
+            "45": 7767,
+            "46": 7891,
+            "47": 7757,
+            "48": 7815,
+            "49": 7895,
+            "50": 7923,
+            "51": 7959,
+            "52": 7974,
+            "53": 7801,
+            "54": 7962,
+            "55": 7979,
+            "56": 7755,
+            "57": 7746,
+            "58": 7704,
+            "59": 7823
+        },
+        "top_shared_timestamps": [
+            {
+                "timestamp_utc": "2000-11-20T20:00:02+00:00",
+                "users": 5,
+                "ratings": 11
+            },
+            {
+                "timestamp_utc": "2000-11-20T07:37:08+00:00",
+                "users": 5,
+                "ratings": 9
+            },
+            {
+                "timestamp_utc": "2000-11-20T07:18:09+00:00",
+                "users": 4,
+                "ratings": 18
+            },
+            {
+                "timestamp_utc": "2000-11-21T01:32:59+00:00",
+                "users": 4,
+                "ratings": 18
+            },
+            {
+                "timestamp_utc": "2000-11-20T22:58:26+00:00",
+                "users": 4,
+                "ratings": 17
+            },
+            {
+                "timestamp_utc": "2000-11-20T04:40:48+00:00",
+                "users": 4,
+                "ratings": 16
+            },
+            {
+                "timestamp_utc": "2000-11-20T08:52:26+00:00",
+                "users": 4,
+                "ratings": 16
+            },
+            {
+                "timestamp_utc": "2000-11-20T08:37:03+00:00",
+                "users": 4,
+                "ratings": 15
+            },
+            {
+                "timestamp_utc": "2000-11-20T04:00:27+00:00",
+                "users": 4,
+                "ratings": 14
+            },
+            {
+                "timestamp_utc": "2000-11-20T06:33:04+00:00",
+                "users": 4,
+                "ratings": 14
+            }
+        ]
+    },
+    "release_years": {
+        "ratings_with_missing_release_year": 0,
+        "release_to_rating_year_gap": {
+            "count": 1000209,
+            "min": 0.0,
+            "p25": 3.0,
+            "median": 8.0,
+            "mean": 13.4278,
+            "p75": 18.0,
+            "p90": 34.0,
+            "p95": 46.0,
+            "p99": 62.0,
+            "max": 82.0
+        },
+        "year_gap_ranges": {
+            "Negative": {
+                "count": 0,
+                "pct": 0.0
+            },
+            "0-1 years": {
+                "count": 116331,
+                "pct": 11.6307
+            },
+            "2-5 years": {
+                "count": 258030,
+                "pct": 25.7976
+            },
+            "6-10 years": {
+                "count": 196339,
+                "pct": 19.6298
+            },
+            "11-20 years": {
+                "count": 225581,
+                "pct": 22.5534
+            },
+            "Over 20 years": {
+                "count": 203928,
+                "pct": 20.3885
+            }
+        }
+    }
+}
